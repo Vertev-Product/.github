@@ -1,6 +1,4 @@
-## Hi there 👋
 
-<!--
 
 **Here are some ideas to get you started:**
 
@@ -289,4 +287,4 @@ Vertev promotes sustainable urban mobility by:
 - Supporting last-mile connectivity
 - Contributing to reduced urban emissions
 - Encouraging eco-friendly transportation choicesgithub/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+
